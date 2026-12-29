@@ -1,0 +1,542 @@
+date,description,amount,account
+2025-01-01,Opening balance,3600.00,Checking
+2025-01-01,Opening balance,6200.00,Savings
+2025-01-01,Opening balance,8070.02,Brokerage
+2025-01-01,Rent,-1350.00,Checking
+2025-01-01,Portfolio value change,-222.05,Brokerage
+2025-01-03,Electricity and water,-108.14,Checking
+2025-01-03,Cinema,-33.12,Checking
+2025-01-04,Groceries,-127.85,Checking
+2025-01-08,Phone and internet,-65.00,Checking
+2025-01-08,Portfolio value change,114.29,Brokerage
+2025-01-10,Cinema,-25.71,Checking
+2025-01-11,Groceries,-98.58,Checking
+2025-01-12,Transit pass,-48.00,Checking
+2025-01-15,Portfolio value change,4.85,Brokerage
+2025-01-18,Groceries,-118.80,Checking
+2025-01-22,Portfolio value change,121.45,Brokerage
+2025-01-24,Bookshop,-55.10,Checking
+2025-01-25,Salary,3030.00,Checking
+2025-01-25,Groceries,-115.56,Checking
+2025-01-26,Transfer to savings,-500.00,Checking
+2025-01-26,Transfer from checking,500.00,Savings
+2025-01-26,Transfer to brokerage,-400.00,Checking
+2025-01-26,Transfer from checking,400.00,Brokerage
+2025-01-28,Interest,27.60,Savings
+2025-01-29,Portfolio value change,-137.33,Brokerage
+2025-02-01,Rent,-1350.00,Checking
+2025-02-01,Groceries,-67.17,Checking
+2025-02-03,Electricity and water,-74.87,Checking
+2025-02-05,Portfolio value change,-202.42,Brokerage
+2025-02-07,Cinema,-67.12,Checking
+2025-02-08,Phone and internet,-65.00,Checking
+2025-02-08,Groceries,-64.46,Checking
+2025-02-12,Transit pass,-48.00,Checking
+2025-02-12,Portfolio value change,67.79,Brokerage
+2025-02-14,Cinema,-60.52,Checking
+2025-02-15,Groceries,-81.14,Checking
+2025-02-19,Portfolio value change,-148.73,Brokerage
+2025-02-21,Bookshop,-18.37,Checking
+2025-02-22,Groceries,-116.26,Checking
+2025-02-25,Salary,3030.00,Checking
+2025-02-26,Transfer to savings,-500.00,Checking
+2025-02-26,Transfer from checking,500.00,Savings
+2025-02-26,Transfer to brokerage,-400.00,Checking
+2025-02-26,Transfer from checking,400.00,Brokerage
+2025-02-26,Portfolio value change,298.64,Brokerage
+2025-02-28,Interest,23.33,Savings
+2025-03-01,Rent,-1350.00,Checking
+2025-03-01,Groceries,-68.81,Checking
+2025-03-03,Electricity and water,-90.80,Checking
+2025-03-05,Portfolio value change,190.89,Brokerage
+2025-03-07,Cinema,-60.01,Checking
+2025-03-08,Phone and internet,-65.00,Checking
+2025-03-08,Groceries,-85.67,Checking
+2025-03-12,Transit pass,-48.00,Checking
+2025-03-12,Portfolio value change,300.55,Brokerage
+2025-03-14,Dinner out,-41.83,Checking
+2025-03-15,Groceries,-93.66,Checking
+2025-03-19,Portfolio value change,85.22,Brokerage
+2025-03-21,Dinner out,-18.04,Checking
+2025-03-22,Groceries,-79.49,Checking
+2025-03-25,Salary,3030.00,Checking
+2025-03-26,Transfer to savings,-500.00,Checking
+2025-03-26,Transfer from checking,500.00,Savings
+2025-03-26,Transfer to brokerage,-400.00,Checking
+2025-03-26,Transfer from checking,400.00,Brokerage
+2025-03-26,Portfolio value change,150.47,Brokerage
+2025-03-28,Interest,24.62,Savings
+2025-03-28,Bookshop,-52.38,Checking
+2025-03-29,Groceries,-67.98,Checking
+2025-04-01,Rent,-1350.00,Checking
+2025-04-02,Portfolio value change,481.44,Brokerage
+2025-04-03,Electricity and water,-116.38,Checking
+2025-04-04,Lunch with friends,-45.59,Checking
+2025-04-05,Groceries,-69.13,Checking
+2025-04-08,Phone and internet,-65.00,Checking
+2025-04-09,Portfolio value change,21.23,Brokerage
+2025-04-11,Dinner out,-29.02,Checking
+2025-04-12,Transit pass,-48.00,Checking
+2025-04-12,Groceries,-82.18,Checking
+2025-04-16,Portfolio value change,69.01,Brokerage
+2025-04-16,Freelance: site for a bakery,1200.00,Checking
+2025-04-18,Dinner out,-22.90,Checking
+2025-04-19,Groceries,-100.08,Checking
+2025-04-23,Portfolio value change,73.24,Brokerage
+2025-04-25,Salary,3030.00,Checking
+2025-04-25,Bookshop,-59.68,Checking
+2025-04-26,Transfer to savings,-500.00,Checking
+2025-04-26,Transfer from checking,500.00,Savings
+2025-04-26,Transfer to brokerage,-400.00,Checking
+2025-04-26,Transfer from checking,400.00,Brokerage
+2025-04-26,Groceries,-77.62,Checking
+2025-04-28,Interest,17.68,Savings
+2025-04-30,Portfolio value change,-90.66,Brokerage
+2025-05-01,Rent,-1350.00,Checking
+2025-05-02,Bookshop,-27.54,Checking
+2025-05-03,Electricity and water,-102.34,Checking
+2025-05-03,Groceries,-96.46,Checking
+2025-05-07,Portfolio value change,41.43,Brokerage
+2025-05-08,Phone and internet,-65.00,Checking
+2025-05-10,Groceries,-127.81,Checking
+2025-05-12,Transit pass,-48.00,Checking
+2025-05-14,Portfolio value change,34.59,Brokerage
+2025-05-16,Dinner out,-35.26,Checking
+2025-05-17,Groceries,-77.34,Checking
+2025-05-21,Portfolio value change,-289.57,Brokerage
+2025-05-23,Dinner out,-21.44,Checking
+2025-05-24,Groceries,-73.98,Checking
+2025-05-25,Salary,3030.00,Checking
+2025-05-26,Transfer to savings,-500.00,Checking
+2025-05-26,Transfer from checking,500.00,Savings
+2025-05-26,Transfer to brokerage,-400.00,Checking
+2025-05-26,Transfer from checking,400.00,Brokerage
+2025-05-28,Interest,19.36,Savings
+2025-05-28,Portfolio value change,289.14,Brokerage
+2025-05-30,Dinner out,-67.99,Checking
+2025-05-31,Groceries,-88.94,Checking
+2025-06-01,Rent,-1350.00,Checking
+2025-06-03,Electricity and water,-94.27,Checking
+2025-06-04,Portfolio value change,-27.29,Brokerage
+2025-06-06,Cinema,-19.27,Checking
+2025-06-07,Groceries,-111.25,Checking
+2025-06-08,Phone and internet,-65.00,Checking
+2025-06-11,Portfolio value change,89.10,Brokerage
+2025-06-12,Transit pass,-48.00,Checking
+2025-06-13,Bookshop,-28.42,Checking
+2025-06-14,Groceries,-110.10,Checking
+2025-06-18,Portfolio value change,-238.12,Brokerage
+2025-06-21,Groceries,-76.97,Checking
+2025-06-25,Salary,3030.00,Checking
+2025-06-25,Portfolio value change,63.02,Brokerage
+2025-06-26,Transfer to savings,-500.00,Checking
+2025-06-26,Transfer from checking,500.00,Savings
+2025-06-26,Transfer to brokerage,-400.00,Checking
+2025-06-26,Transfer from checking,400.00,Brokerage
+2025-06-27,Lunch with friends,-36.70,Checking
+2025-06-28,Interest,27.50,Savings
+2025-06-28,Groceries,-82.43,Checking
+2025-07-01,Rent,-1350.00,Checking
+2025-07-02,Portfolio value change,16.00,Brokerage
+2025-07-03,Electricity and water,-121.52,Checking
+2025-07-05,Groceries,-78.10,Checking
+2025-07-08,Phone and internet,-65.00,Checking
+2025-07-09,Portfolio value change,-86.88,Brokerage
+2025-07-09,Flights,-1180.00,Checking
+2025-07-11,Bookshop,-57.52,Checking
+2025-07-12,Transit pass,-48.00,Checking
+2025-07-12,Groceries,-111.44,Checking
+2025-07-16,Portfolio value change,92.64,Brokerage
+2025-07-18,Lunch with friends,-37.53,Checking
+2025-07-19,Groceries,-122.60,Checking
+2025-07-21,Hotel,-940.00,Checking
+2025-07-23,Portfolio value change,65.98,Brokerage
+2025-07-25,Salary,3030.00,Checking
+2025-07-25,Lunch with friends,-52.47,Checking
+2025-07-26,Transfer to savings,-500.00,Checking
+2025-07-26,Transfer from checking,500.00,Savings
+2025-07-26,Transfer to brokerage,-400.00,Checking
+2025-07-26,Transfer from checking,400.00,Brokerage
+2025-07-26,Groceries,-110.86,Checking
+2025-07-28,Interest,25.05,Savings
+2025-07-30,Portfolio value change,-0.15,Brokerage
+2025-08-01,Rent,-1350.00,Checking
+2025-08-01,Dinner out,-28.35,Checking
+2025-08-02,Groceries,-80.71,Checking
+2025-08-03,Electricity and water,-109.26,Checking
+2025-08-06,Portfolio value change,160.60,Brokerage
+2025-08-08,Phone and internet,-65.00,Checking
+2025-08-08,Dinner out,-40.95,Checking
+2025-08-09,Groceries,-79.39,Checking
+2025-08-12,Transit pass,-48.00,Checking
+2025-08-13,Portfolio value change,158.15,Brokerage
+2025-08-15,Lunch with friends,-51.70,Checking
+2025-08-16,Groceries,-98.51,Checking
+2025-08-20,Portfolio value change,-35.38,Brokerage
+2025-08-22,Dinner out,-32.43,Checking
+2025-08-23,Groceries,-85.09,Checking
+2025-08-25,Salary,3030.00,Checking
+2025-08-26,Transfer to savings,-500.00,Checking
+2025-08-26,Transfer from checking,500.00,Savings
+2025-08-26,Transfer to brokerage,-400.00,Checking
+2025-08-26,Transfer from checking,400.00,Brokerage
+2025-08-27,Portfolio value change,-150.79,Brokerage
+2025-08-28,Interest,17.69,Savings
+2025-08-29,Cinema,-54.89,Checking
+2025-08-30,Groceries,-89.11,Checking
+2025-09-01,Rent,-1350.00,Checking
+2025-09-03,Electricity and water,-123.81,Checking
+2025-09-03,Portfolio value change,235.90,Brokerage
+2025-09-05,Cinema,-66.32,Checking
+2025-09-06,Groceries,-64.87,Checking
+2025-09-08,Phone and internet,-65.00,Checking
+2025-09-10,Portfolio value change,246.37,Brokerage
+2025-09-12,Transit pass,-48.00,Checking
+2025-09-12,Lunch with friends,-20.74,Checking
+2025-09-13,Groceries,-63.74,Checking
+2025-09-17,Portfolio value change,-75.07,Brokerage
+2025-09-19,Dinner out,-57.50,Checking
+2025-09-20,Groceries,-67.51,Checking
+2025-09-24,Portfolio value change,12.50,Brokerage
+2025-09-25,Salary,3030.00,Checking
+2025-09-26,Transfer to savings,-500.00,Checking
+2025-09-26,Transfer from checking,500.00,Savings
+2025-09-26,Transfer to brokerage,-400.00,Checking
+2025-09-26,Transfer from checking,400.00,Brokerage
+2025-09-27,Groceries,-68.16,Checking
+2025-09-28,Interest,24.27,Savings
+2025-10-01,Rent,-1350.00,Checking
+2025-10-01,Portfolio value change,-147.66,Brokerage
+2025-10-03,Electricity and water,-114.73,Checking
+2025-10-03,Dinner out,-28.61,Checking
+2025-10-04,Groceries,-126.98,Checking
+2025-10-08,Phone and internet,-65.00,Checking
+2025-10-08,Portfolio value change,221.94,Brokerage
+2025-10-10,Bookshop,-24.36,Checking
+2025-10-11,Groceries,-96.17,Checking
+2025-10-12,Transit pass,-48.00,Checking
+2025-10-14,Freelance: booking form,900.00,Checking
+2025-10-15,Portfolio value change,-8.78,Brokerage
+2025-10-18,Groceries,-64.47,Checking
+2025-10-22,Portfolio value change,214.14,Brokerage
+2025-10-24,Bookshop,-49.06,Checking
+2025-10-25,Salary,3030.00,Checking
+2025-10-25,Groceries,-109.73,Checking
+2025-10-26,Transfer to savings,-500.00,Checking
+2025-10-26,Transfer from checking,500.00,Savings
+2025-10-26,Transfer to brokerage,-400.00,Checking
+2025-10-26,Transfer from checking,400.00,Brokerage
+2025-10-28,Interest,15.25,Savings
+2025-10-29,Portfolio value change,-172.17,Brokerage
+2025-10-31,Dinner out,-25.42,Checking
+2025-11-01,Rent,-1350.00,Checking
+2025-11-01,Groceries,-114.38,Checking
+2025-11-03,Electricity and water,-79.46,Checking
+2025-11-05,Portfolio value change,466.88,Brokerage
+2025-11-07,Bookshop,-65.59,Checking
+2025-11-08,Phone and internet,-65.00,Checking
+2025-11-08,Groceries,-99.49,Checking
+2025-11-12,Transit pass,-48.00,Checking
+2025-11-12,Portfolio value change,16.86,Brokerage
+2025-11-14,Dinner out,-60.49,Checking
+2025-11-15,Groceries,-123.45,Checking
+2025-11-19,Portfolio value change,-145.23,Brokerage
+2025-11-21,Dinner out,-36.85,Checking
+2025-11-22,Groceries,-119.20,Checking
+2025-11-25,Salary,3030.00,Checking
+2025-11-26,Transfer to savings,-500.00,Checking
+2025-11-26,Transfer from checking,500.00,Savings
+2025-11-26,Transfer to brokerage,-400.00,Checking
+2025-11-26,Transfer from checking,400.00,Brokerage
+2025-11-26,Portfolio value change,18.49,Brokerage
+2025-11-28,Interest,17.31,Savings
+2025-11-28,Bookshop,-38.95,Checking
+2025-11-29,Groceries,-62.92,Checking
+2025-12-01,Rent,-1350.00,Checking
+2025-12-03,Electricity and water,-100.14,Checking
+2025-12-03,Portfolio value change,-64.66,Brokerage
+2025-12-05,Cinema,-46.05,Checking
+2025-12-06,Groceries,-116.06,Checking
+2025-12-08,Phone and internet,-65.00,Checking
+2025-12-10,Portfolio value change,335.08,Brokerage
+2025-12-12,Transit pass,-48.00,Checking
+2025-12-13,Groceries,-102.82,Checking
+2025-12-17,Portfolio value change,180.27,Brokerage
+2025-12-19,Cinema,-69.95,Checking
+2025-12-20,Groceries,-97.29,Checking
+2025-12-24,Portfolio value change,-82.55,Brokerage
+2025-12-25,Salary,3030.00,Checking
+2025-12-26,Transfer to savings,-500.00,Checking
+2025-12-26,Transfer from checking,500.00,Savings
+2025-12-26,Transfer to brokerage,-400.00,Checking
+2025-12-26,Transfer from checking,400.00,Brokerage
+2025-12-27,Groceries,-123.81,Checking
+2025-12-28,Interest,19.10,Savings
+2025-12-31,Portfolio value change,186.03,Brokerage
+2026-01-01,Rent,-1350.00,Checking
+2026-01-02,Lunch with friends,-35.19,Checking
+2026-01-03,Electricity and water,-81.15,Checking
+2026-01-03,Groceries,-73.02,Checking
+2026-01-07,Portfolio value change,-106.35,Brokerage
+2026-01-08,Phone and internet,-65.00,Checking
+2026-01-09,Dinner out,-23.25,Checking
+2026-01-10,Groceries,-84.67,Checking
+2026-01-12,Transit pass,-48.00,Checking
+2026-01-14,Portfolio value change,79.83,Brokerage
+2026-01-16,Cinema,-51.91,Checking
+2026-01-17,Groceries,-93.33,Checking
+2026-01-21,Portfolio value change,-57.46,Brokerage
+2026-01-23,Bookshop,-73.06,Checking
+2026-01-24,Groceries,-87.83,Checking
+2026-01-25,Salary,3310.00,Checking
+2026-01-26,Transfer to savings,-500.00,Checking
+2026-01-26,Transfer from checking,500.00,Savings
+2026-01-26,Transfer to brokerage,-400.00,Checking
+2026-01-26,Transfer from checking,400.00,Brokerage
+2026-01-28,Interest,27.79,Savings
+2026-01-28,Portfolio value change,-44.07,Brokerage
+2026-01-30,Dinner out,-73.56,Checking
+2026-01-31,Groceries,-120.05,Checking
+2026-02-01,Rent,-1350.00,Checking
+2026-02-03,Electricity and water,-93.02,Checking
+2026-02-04,Portfolio value change,59.33,Brokerage
+2026-02-06,Lunch with friends,-71.18,Checking
+2026-02-07,Groceries,-126.84,Checking
+2026-02-08,Phone and internet,-65.00,Checking
+2026-02-11,Portfolio value change,-241.57,Brokerage
+2026-02-12,Transit pass,-48.00,Checking
+2026-02-13,Cinema,-20.02,Checking
+2026-02-14,Groceries,-125.01,Checking
+2026-02-18,Portfolio value change,-82.70,Brokerage
+2026-02-21,Groceries,-81.44,Checking
+2026-02-25,Salary,3310.00,Checking
+2026-02-25,Portfolio value change,103.52,Brokerage
+2026-02-26,Transfer to savings,-500.00,Checking
+2026-02-26,Transfer from checking,500.00,Savings
+2026-02-26,Transfer to brokerage,-400.00,Checking
+2026-02-26,Transfer from checking,400.00,Brokerage
+2026-02-28,Interest,17.36,Savings
+2026-02-28,Groceries,-98.57,Checking
+2026-03-01,Rent,-1350.00,Checking
+2026-03-03,Electricity and water,-78.93,Checking
+2026-03-04,Portfolio value change,-333.61,Brokerage
+2026-03-06,Lunch with friends,-24.38,Checking
+2026-03-07,Groceries,-118.07,Checking
+2026-03-08,Phone and internet,-65.00,Checking
+2026-03-10,Laptop,-1899.00,Checking
+2026-03-11,Portfolio value change,160.48,Brokerage
+2026-03-12,Transit pass,-48.00,Checking
+2026-03-13,Dinner out,-56.68,Checking
+2026-03-14,Groceries,-105.81,Checking
+2026-03-18,Portfolio value change,405.67,Brokerage
+2026-03-20,Cinema,-36.55,Checking
+2026-03-21,Groceries,-84.31,Checking
+2026-03-25,Salary,3310.00,Checking
+2026-03-25,Portfolio value change,81.72,Brokerage
+2026-03-26,Transfer to savings,-500.00,Checking
+2026-03-26,Transfer from checking,500.00,Savings
+2026-03-26,Transfer to brokerage,-400.00,Checking
+2026-03-26,Transfer from checking,400.00,Brokerage
+2026-03-28,Interest,25.24,Savings
+2026-03-28,Groceries,-112.33,Checking
+2026-04-01,Rent,-1350.00,Checking
+2026-04-01,Portfolio value change,-222.38,Brokerage
+2026-04-03,Electricity and water,-83.04,Checking
+2026-04-03,Cinema,-25.14,Checking
+2026-04-04,Groceries,-95.62,Checking
+2026-04-08,Phone and internet,-65.00,Checking
+2026-04-08,Portfolio value change,341.50,Brokerage
+2026-04-10,Bookshop,-34.12,Checking
+2026-04-11,Groceries,-113.24,Checking
+2026-04-12,Transit pass,-48.00,Checking
+2026-04-15,Portfolio value change,-103.14,Brokerage
+2026-04-18,Groceries,-62.55,Checking
+2026-04-22,Portfolio value change,-159.77,Brokerage
+2026-04-25,Salary,3310.00,Checking
+2026-04-25,Groceries,-127.27,Checking
+2026-04-26,Transfer to savings,-500.00,Checking
+2026-04-26,Transfer from checking,500.00,Savings
+2026-04-26,Transfer to brokerage,-400.00,Checking
+2026-04-26,Transfer from checking,400.00,Brokerage
+2026-04-28,Interest,22.02,Savings
+2026-04-29,Portfolio value change,225.41,Brokerage
+2026-05-01,Rent,-1350.00,Checking
+2026-05-01,Cinema,-26.10,Checking
+2026-05-02,Groceries,-121.14,Checking
+2026-05-03,Electricity and water,-122.56,Checking
+2026-05-06,Portfolio value change,130.82,Brokerage
+2026-05-08,Phone and internet,-65.00,Checking
+2026-05-08,Bookshop,-25.19,Checking
+2026-05-09,Groceries,-87.38,Checking
+2026-05-12,Transit pass,-48.00,Checking
+2026-05-13,Portfolio value change,-14.41,Brokerage
+2026-05-15,Lunch with friends,-39.45,Checking
+2026-05-16,Groceries,-120.84,Checking
+2026-05-19,Freelance: shop redesign,2100.00,Checking
+2026-05-20,Portfolio value change,154.90,Brokerage
+2026-05-22,Bookshop,-46.02,Checking
+2026-05-23,Groceries,-107.08,Checking
+2026-05-25,Salary,3310.00,Checking
+2026-05-26,Transfer to savings,-500.00,Checking
+2026-05-26,Transfer from checking,500.00,Savings
+2026-05-26,Transfer to brokerage,-400.00,Checking
+2026-05-26,Transfer from checking,400.00,Brokerage
+2026-05-27,Portfolio value change,-118.02,Brokerage
+2026-05-28,Interest,23.63,Savings
+2026-05-30,Groceries,-101.93,Checking
+2026-06-01,Rent,-1350.00,Checking
+2026-06-03,Electricity and water,-72.32,Checking
+2026-06-03,Portfolio value change,118.56,Brokerage
+2026-06-05,Dinner out,-32.16,Checking
+2026-06-06,Groceries,-105.67,Checking
+2026-06-08,Phone and internet,-65.00,Checking
+2026-06-10,Portfolio value change,448.90,Brokerage
+2026-06-12,Transit pass,-48.00,Checking
+2026-06-12,Cinema,-56.54,Checking
+2026-06-13,Groceries,-74.17,Checking
+2026-06-17,Portfolio value change,486.20,Brokerage
+2026-06-19,Bookshop,-58.35,Checking
+2026-06-20,Groceries,-109.42,Checking
+2026-06-24,Portfolio value change,34.50,Brokerage
+2026-06-25,Salary,3310.00,Checking
+2026-06-26,Transfer to savings,-500.00,Checking
+2026-06-26,Transfer from checking,500.00,Savings
+2026-06-26,Transfer to brokerage,-400.00,Checking
+2026-06-26,Transfer from checking,400.00,Brokerage
+2026-06-27,Groceries,-69.04,Checking
+2026-06-28,Interest,19.53,Savings
+2026-07-01,Rent,-1350.00,Checking
+2026-07-01,Portfolio value change,-214.41,Brokerage
+2026-07-03,Electricity and water,-116.00,Checking
+2026-07-03,Lunch with friends,-43.53,Checking
+2026-07-04,Groceries,-116.99,Checking
+2026-07-08,Phone and internet,-65.00,Checking
+2026-07-08,Portfolio value change,134.79,Brokerage
+2026-07-10,Cinema,-42.94,Checking
+2026-07-11,Groceries,-73.56,Checking
+2026-07-12,Transit pass,-48.00,Checking
+2026-07-15,Portfolio value change,285.94,Brokerage
+2026-07-17,Cinema,-51.67,Checking
+2026-07-18,Groceries,-105.90,Checking
+2026-07-22,Portfolio value change,-15.42,Brokerage
+2026-07-24,Dinner out,-67.58,Checking
+2026-07-25,Salary,3310.00,Checking
+2026-07-25,Groceries,-92.88,Checking
+2026-07-26,Transfer to savings,-500.00,Checking
+2026-07-26,Transfer from checking,500.00,Savings
+2026-07-26,Transfer to brokerage,-400.00,Checking
+2026-07-26,Transfer from checking,400.00,Brokerage
+2026-07-28,Interest,15.56,Savings
+2026-07-29,Portfolio value change,-26.14,Brokerage
+2026-08-01,Rent,-1350.00,Checking
+2026-08-01,Groceries,-106.56,Checking
+2026-08-03,Electricity and water,-116.11,Checking
+2026-08-05,Portfolio value change,19.98,Brokerage
+2026-08-06,Dentist,-640.00,Checking
+2026-08-07,Dinner out,-31.66,Checking
+2026-08-08,Phone and internet,-65.00,Checking
+2026-08-08,Groceries,-67.39,Checking
+2026-08-12,Transit pass,-48.00,Checking
+2026-08-12,Portfolio value change,246.11,Brokerage
+2026-08-15,Groceries,-127.56,Checking
+2026-08-19,Portfolio value change,-63.00,Brokerage
+2026-08-22,Groceries,-84.05,Checking
+2026-08-25,Salary,3310.00,Checking
+2026-08-26,Transfer to savings,-500.00,Checking
+2026-08-26,Transfer from checking,500.00,Savings
+2026-08-26,Transfer to brokerage,-400.00,Checking
+2026-08-26,Transfer from checking,400.00,Brokerage
+2026-08-26,Portfolio value change,40.72,Brokerage
+2026-08-28,Interest,21.95,Savings
+2026-08-28,Bookshop,-61.00,Checking
+2026-08-29,Groceries,-87.98,Checking
+2026-09-01,Rent,-1350.00,Checking
+2026-09-02,Portfolio value change,279.70,Brokerage
+2026-09-03,Electricity and water,-78.89,Checking
+2026-09-04,Dinner out,-39.31,Checking
+2026-09-05,Groceries,-72.60,Checking
+2026-09-08,Phone and internet,-65.00,Checking
+2026-09-09,Portfolio value change,-136.24,Brokerage
+2026-09-11,Cinema,-36.61,Checking
+2026-09-12,Transit pass,-48.00,Checking
+2026-09-12,Groceries,-62.96,Checking
+2026-09-16,Portfolio value change,-516.78,Brokerage
+2026-09-18,Lunch with friends,-47.11,Checking
+2026-09-19,Groceries,-82.02,Checking
+2026-09-23,Portfolio value change,-37.16,Brokerage
+2026-09-25,Salary,3310.00,Checking
+2026-09-25,Dinner out,-59.81,Checking
+2026-09-26,Transfer to savings,-500.00,Checking
+2026-09-26,Transfer from checking,500.00,Savings
+2026-09-26,Transfer to brokerage,-400.00,Checking
+2026-09-26,Transfer from checking,400.00,Brokerage
+2026-09-26,Groceries,-113.07,Checking
+2026-09-28,Interest,20.13,Savings
+2026-09-30,Portfolio value change,-32.56,Brokerage
+2026-10-01,Rent,-1350.00,Checking
+2026-10-02,Bookshop,-19.90,Checking
+2026-10-03,Electricity and water,-100.78,Checking
+2026-10-03,Groceries,-113.85,Checking
+2026-10-07,Portfolio value change,-185.58,Brokerage
+2026-10-08,Phone and internet,-65.00,Checking
+2026-10-09,Cinema,-69.71,Checking
+2026-10-10,Groceries,-105.74,Checking
+2026-10-12,Transit pass,-48.00,Checking
+2026-10-14,Portfolio value change,168.46,Brokerage
+2026-10-16,Cinema,-62.47,Checking
+2026-10-17,Groceries,-112.11,Checking
+2026-10-21,Portfolio value change,-62.31,Brokerage
+2026-10-24,Groceries,-113.43,Checking
+2026-10-25,Salary,3310.00,Checking
+2026-10-26,Transfer to savings,-500.00,Checking
+2026-10-26,Transfer from checking,500.00,Savings
+2026-10-26,Transfer to brokerage,-400.00,Checking
+2026-10-26,Transfer from checking,400.00,Brokerage
+2026-10-28,Interest,22.11,Savings
+2026-10-28,Portfolio value change,-23.91,Brokerage
+2026-10-31,Groceries,-87.87,Checking
+2026-11-01,Rent,-1350.00,Checking
+2026-11-03,Electricity and water,-119.40,Checking
+2026-11-04,Portfolio value change,-153.71,Brokerage
+2026-11-06,Cinema,-25.93,Checking
+2026-11-07,Groceries,-72.97,Checking
+2026-11-08,Phone and internet,-65.00,Checking
+2026-11-11,Portfolio value change,471.18,Brokerage
+2026-11-12,Transit pass,-48.00,Checking
+2026-11-14,Groceries,-72.85,Checking
+2026-11-17,Freelance: menu app,1350.00,Checking
+2026-11-18,Portfolio value change,11.12,Brokerage
+2026-11-20,Bookshop,-62.50,Checking
+2026-11-21,Groceries,-126.71,Checking
+2026-11-25,Salary,3310.00,Checking
+2026-11-25,Portfolio value change,-126.02,Brokerage
+2026-11-26,Transfer to savings,-500.00,Checking
+2026-11-26,Transfer from checking,500.00,Savings
+2026-11-26,Transfer to brokerage,-400.00,Checking
+2026-11-26,Transfer from checking,400.00,Brokerage
+2026-11-27,Cinema,-50.99,Checking
+2026-11-28,Interest,27.86,Savings
+2026-11-28,Groceries,-118.13,Checking
+2026-12-01,Rent,-1350.00,Checking
+2026-12-02,Portfolio value change,63.51,Brokerage
+2026-12-03,Electricity and water,-116.68,Checking
+2026-12-04,Lunch with friends,-27.45,Checking
+2026-12-05,Groceries,-119.72,Checking
+2026-12-08,Phone and internet,-65.00,Checking
+2026-12-09,Portfolio value change,-54.96,Brokerage
+2026-12-11,Lunch with friends,-59.18,Checking
+2026-12-12,Transit pass,-48.00,Checking
+2026-12-12,Groceries,-118.17,Checking
+2026-12-15,Gifts,-234.00,Checking
+2026-12-16,Portfolio value change,223.42,Brokerage
+2026-12-18,Dinner out,-21.06,Checking
+2026-12-19,Groceries,-124.42,Checking
+2026-12-23,Portfolio value change,-293.19,Brokerage
+2026-12-25,Salary,3310.00,Checking
+2026-12-25,Bookshop,-30.00,Checking
+2026-12-26,Transfer to savings,-500.00,Checking
+2026-12-26,Transfer from checking,500.00,Savings
+2026-12-26,Transfer to brokerage,-400.00,Checking
+2026-12-26,Transfer from checking,400.00,Brokerage
+2026-12-26,Groceries,-77.52,Checking
+2026-12-28,Interest,18.77,Savings
