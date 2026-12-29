@@ -1,8 +1,8 @@
 @font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(./manrope.woff2) format('woff2')} /* License: manrope-LICENSE.txt */
 :root{
-  color-scheme:dark;--bg:#1A1110;--raised:#261B19;--text:#FAEBD7;--accent:#FFBA00;
-  --muted:rgba(250,235,215,.72);--quiet:rgba(250,235,215,.56);--line:rgba(250,235,215,.12);
-  --outline:rgba(250,235,215,.2);--ease:.16s cubic-bezier(.22,1,.36,1)
+  color-scheme:dark;--bg:#0B0B0C;--raised:#161618;--text:#F2F2F0;--accent:#FFBA00;
+  --muted:rgba(242,242,240,.72);--quiet:rgba(242,242,240,.56);--line:rgba(242,242,240,.12);
+  --outline:rgba(242,242,240,.2);--ease:.16s cubic-bezier(.22,1,.36,1)
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
